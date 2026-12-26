@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An embedded archive of Web Technologies evaluations, project demos, and solutions.">
+    <title>Web Technologies | Evaluations</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#overview" aria-label="Web Technologies evaluations home">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span>Web Technologies<span class="brand-subtitle">ACADEMIC PORTFOLIO</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Evaluations">
+          <a href="#overview" data-page="overview">Overview</a>
+          <a href="#evaluation-1" data-page="evaluation-1">01 / HTML, CSS &amp; JS</a>
+          <a href="#evaluation-2" data-page="evaluation-2">02 / Node &amp; Express</a>
+          <a href="#evaluation-3" data-page="evaluation-3">03 / React</a>
+          <a href="#constructconnect" data-page="constructconnect">ConstructConnect</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="view is-active" data-view="overview" aria-labelledby="overview-title">
+        <div class="hero-band">
+          <div class="hero-content">
+            <p class="eyebrow">WEB TECHNOLOGIES · EVALUATION ARCHIVE</p>
+            <h1 id="overview-title">Learning by building<br><em>and testing ideas.</em></h1>
+            <p class="hero-copy">A collection of course evaluations, working demonstrations, and the ConstructConnect project.</p>
+            <a class="button button-primary" href="#evaluation-1" data-page="evaluation-1">Explore evaluations <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="content-wrap overview-content">
+          <div class="section-heading">
+            <p class="eyebrow">COURSEWORK INDEX</p>
+            <h2>Explore the work</h2>
+            <p>Choose an evaluation to view its question, solution, or interactive example.</p>
+          </div>
+          <div class="card-grid">
+            <article class="overview-card">
+              <p class="card-number">01 / FOUNDATIONS</p>
+              <h3>HTML, CSS &amp; JavaScript</h3>
+              <p>Open the first evaluation page and review the web fundamentals example.</p>
+              <a href="#evaluation-1" data-page="evaluation-1">View evaluation <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="overview-card">
+              <p class="card-number">02 / SERVER-SIDE</p>
+              <h3>Node.js &amp; Express</h3>
+              <p>A Library Management System with book records, search, and an Express API.</p>
+              <a href="#evaluation-2" data-page="evaluation-2">View evaluation <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="overview-card">
+              <p class="card-number">03 / INTERACTIVE UI</p>
+              <h3>React, Hooks &amp; Routing</h3>
+              <p>A task manager that tracks activities and completion using React state.</p>
+              <a href="#evaluation-3" data-page="evaluation-3">Try the demo <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="overview-card overview-card-accent">
+              <p class="card-number">04 / ACADEMIC SOFTWARE</p>
+              <h3>ConstructConnect</h3>
+              <p>Explore the construction-professional connections and opportunities platform.</p>
+              <a href="#constructconnect" data-page="constructconnect">Open project <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="evaluation-1" aria-labelledby="evaluation-1-title" hidden>
+        <div class="content-wrap page-content">
+          <p class="eyebrow">EVALUATION 01 · HTML, CSS &amp; JAVASCRIPT</p>
+          <h1 id="evaluation-1-title">Web foundations</h1>
+          <p class="page-intro">The first evaluation is provided as a separate Google Sites page. It may ask visitors to sign in with a KLE account.</p>
+          <div class="embed-unavailable" role="note">
+            <p class="eyebrow">EXTERNAL GOOGLE SITE</p>
+            <h2>This page cannot be embedded here</h2>
+            <p>The source page restricts iframe embedding and may require a KLE account. Open it separately to view Evaluation 01.</p>
+            <a class="button button-primary" href="https://sites.google.com/kletech.ac.in/aishwarya-252/example" target="_blank" rel="noopener noreferrer">Open Evaluation 01 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="evaluation-2" aria-labelledby="evaluation-2-title" hidden>
+        <div class="content-wrap page-content">
+          <p class="eyebrow">EVALUATION 02 · NODE.JS &amp; EXPRESS</p>
+          <h1 id="evaluation-2-title">Library Management System</h1>
+          <p class="page-intro">Add book details to a table, search the collection, and review the Express API implementation.</p>
+          <div class="question-card">
+            <p class="eyebrow">EVALUATION QUESTION</p>
+            <p>Build a Library Management System that accepts a book title, author, and publication year; validates and displays records; and supports case-insensitive search by title or author through an Express API.</p>
+            <a class="button button-secondary" href="https://shreyoshic.github.io/Web-Portfolio/evaluations/evaluation-2.html" target="_blank" rel="noopener noreferrer">View question, solution &amp; demo <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="frame-shell">
+            <iframe
+              title="Evaluation 02: Library Management System demo and solution"
+              src="https://shreyoshic.github.io/Web-Portfolio/evaluations/evaluation-2.html"
+              loading="lazy"
+              allow="fullscreen">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="evaluation-3" aria-labelledby="evaluation-3-title" hidden>
+        <div class="content-wrap page-content">
+          <p class="eyebrow">EVALUATION 03 · REACT, HOOKS &amp; ROUTING</p>
+          <h1 id="evaluation-3-title">To-Do List application</h1>
+          <div class="question-card question-layout">
+            <div>
+              <p class="eyebrow">EVALUATION QUESTION</p>
+              <p>Develop a To-Do List application that helps users manage daily activities.</p>
+            </div>
+            <ul class="requirements">
+              <li>Create Home and Task Management pages.</li>
+              <li>Add and display tasks.</li>
+              <li>Mark tasks as completed.</li>
+              <li>Use React state to manage the task list.</li>
+            </ul>
+          </div>
+          <div class="demo-heading">
+            <div>
+              <p class="eyebrow">INTERACTIVE ANSWER</p>
+              <h2>Task manager demo</h2>
+            </div>
+            <p>Try adding tasks and marking them complete. Changes stay in this browser session.</p>
+          </div>
+          <div id="react-root" class="react-root" aria-live="polite">
+            <p class="loading-message">Loading the React demonstration…</p>
+          </div>
+          <div id="react-error" class="notice notice-error" role="alert" hidden>
+            The React demo could not load. Check your internet connection, then refresh this page.
+          </div>
+          <details class="implementation-note">
+            <summary>Implementation notes</summary>
+            <p>The demo uses a React function component and <code>useState</code> for the current page, task input, and task list. Task updates use immutable state changes.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="view" data-view="constructconnect" aria-labelledby="constructconnect-title" hidden>
+        <div class="content-wrap page-content">
+          <p class="eyebrow">ACADEMIC SOFTWARE PROJECT</p>
+          <h1 id="constructconnect-title">ConstructConnect</h1>
+          <p class="page-intro">A platform concept connecting construction professionals with people, projects, and new opportunities.</p>
+          <div class="project-actions">
+            <a class="button button-primary" href="https://conctructconnect.onrender.com/" target="_blank" rel="noopener noreferrer">Open ConstructConnect <span aria-hidden="true">↗</span></a>
+            <span>Or explore the live project below.</span>
+          </div>
+          <div class="frame-shell">
+            <iframe
+              title="ConstructConnect live project"
+              src="https://conctructconnect.onrender.com/"
+              loading="lazy"
+              allow="fullscreen">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Web Technologies · Academic Portfolio</span>
+        <a href="#overview" data-page="overview">Back to overview ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
