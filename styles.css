@@ -348,25 +348,6 @@ h3 {
   font-size: 13px;
 }
 
-.embed-unavailable {
-  padding: clamp(24px, 5vw, 48px);
-  background: #f2f5f3;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-}
-
-.embed-unavailable h2 {
-  margin-bottom: 10px;
-  font-size: clamp(26px, 4vw, 38px);
-  line-height: 1.15;
-}
-
-.embed-unavailable > p:not(.eyebrow) {
-  max-width: 700px;
-  margin-bottom: 22px;
-  color: var(--muted);
-}
-
 .question-card {
   display: block;
   margin-block: 24px 30px;
